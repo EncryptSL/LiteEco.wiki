@@ -13,7 +13,9 @@ LiteEco offers a comprehensive set of permissions that grant precise control ove
 
 You can use the permission groups to give access to all children permissions.
 
-### Player commands - `lite.eco.player`
+## Player commands
+
+`lite.eco.player`
 
 ```YAML
 # Main player command for LiteEco.
@@ -37,7 +39,9 @@ You can use the permission groups to give access to all children permissions.
   Permission: lite.eco.pay
 ```
 
-### Admin commands : `lite.eco.admin`
+## Admin commands
+
+`lite.eco.admin`
 
 ```YAML
 # Main admin command for LiteEco.
@@ -88,5 +92,3 @@ You can use the permission groups to give access to all children permissions.
 /eco reload:
   Permission: lite.eco.admin.reload
 ```
-
-[Banner]: https://i.ibb.co/gvpv3CX/LiteEco.jpg
