@@ -1,7 +1,5 @@
 <div align=center>
 
-## LiteEco - Permissions
-
 <img src="https://i.ibb.co/gvpv3CX/LiteEco.jpg" width=800>
 
 ### LiteEco provides various permissions for player and admin commands to control access to specific features.
