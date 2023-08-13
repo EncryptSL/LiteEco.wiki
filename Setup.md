@@ -49,14 +49,16 @@ These settings control whether certain messages will be displayed or broadcasted
 You can enable or disable each message type using these options:
 
 ```YAML
-# These settings disable messages.
-disable_messages:
-  global_broadcast_pay: false
-  global_broadcast_withdraw: false
-  global_broadcast_set: false
-  target_success_pay: false
-  target_success_withdraw: false
-  target_success_set: false
+# These settings toggle messages.
+messages:
+  global:
+    notify_add: true
+    notify_withdraw: true
+    notify_set: true
+  target:
+    notify_add: true
+    notify_withdraw: true
+    notify_set: false
 ```
 
 ## Database Settings
