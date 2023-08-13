@@ -88,6 +88,10 @@ You can use the permission groups to give access to all children permissions.
 /eco migration <argument>:
   Permission: lite.eco.admin.migration
 
+# Create non player accounts and save into database.
+/eco debug create accounts <amount>
+  Permission: lite.eco.debug.create.accounts
+
 # Reload the configuration.
 /eco reload:
   Permission: lite.eco.admin.reload
