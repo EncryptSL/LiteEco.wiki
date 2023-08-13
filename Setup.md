@@ -74,7 +74,7 @@ database:
   # For MySQL, the JDBC connection URL in the format: jdbc:mysql://your_host:port/name_of_database
   connection:
     # Settings for JDBC_HOST
-    jdbc_url: "jdbc:sqlite:plugins/LiteEco/database.db"
+    jdbc_url: jdbc:sqlite:plugins/LiteEco/database.db
     # The username of the user to connect to your database (MySQL only).
     username: user_name
     # The password of the user to connect to your database (MySQL only).
