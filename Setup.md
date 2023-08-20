@@ -17,11 +17,15 @@ This section contains essential configurations for the LiteEco plugin.
 These settings you to define specific settings that govern the overall behavior and features.
 
 ```YAML
-#Official settings for this plugin.
+# Official settings for this plugin.
 plugin:
   # Translations list of supported locales below
   # https://github.com/EncryptSL/LiteEco/blob/main/src/main/kotlin/encryptsl/cekuj/net/api/enums/LangKey.kt
   translation: EN_US
+  # Plugin prefix
+  prefix: <#64646F>[<#F9AD47>LiteEco<#64646F>]</#64646F>
+  # Debugging
+  debug: false
 ```
 
 ## Economy Settings
