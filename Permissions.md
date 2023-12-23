@@ -88,6 +88,12 @@ You can use the permission groups to give access to all children permissions.
 /eco migration <argument>:
   Permission: lite.eco.admin.migration
 
+# Convert economy from other plugin to LiteEco
+# But not to other plugin.
+# Since 1.4.2 and above.
+/eco convert <economy>:
+  Permission: lite.eco.admin.convert
+
 # Create non player accounts and save into database.
 /eco debug create accounts <amount>:
   Permission: lite.eco.debug.create.accounts
