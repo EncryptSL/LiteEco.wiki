@@ -23,7 +23,7 @@ plugin:
   # https://github.com/EncryptSL/LiteEco/blob/main/src/main/kotlin/encryptsl/cekuj/net/api/enums/LangKey.kt
   translation: EN_US
   # Plugin prefix
-  prefix: <#64646F>[<#F9AD47>LiteEco<#64646F>]</#64646F>
+  prefix: "<#64646F>[<#F9AD47>LiteEco<#64646F>]</#64646F>"
   # Debugging
   debug: false
 ```
@@ -36,15 +36,15 @@ These settings help you define the appearance and behavior of the virtual curren
 
 ```YAML
 economy:
-  # Prefix of Currency
-  currency_prefix: €
-  # Name of Currency
-  currency_name: LE
+  # Currency Full Format
+  # This format replacing currency_name and currency_prefix.
+  # Placeholders: <balance>, %balance%, {balance}
+  currency_format: "$ <balance> LE"
   # This amount is granted to players who don't have an existing account in the database.
   starting_balance: 30
-  # This amount is checked when player is above allowed limit - Since 1.4.2 and above
+  # This amount is checked when player is above allowed limit
   balance_limit: 1000000
-  # Enabled or disable balance limit, disabled check mean fully for paid amounts by player, given/set by admins. - Since 1.4.2 and above
+  # Enabled or disable balance limit, disabled check mean fully for paid amounts by player, given/set by admins.
   balance_limit_check: true
   # Convert large currency values into a more compact format.
   compact_display: false
@@ -66,7 +66,7 @@ messages:
   target:
     notify_add: true
     notify_withdraw: true
-    notify_set: false
+    notify_set: true
 ```
 
 ## Database Settings
@@ -82,7 +82,7 @@ database:
   # For MySQL, the JDBC connection URL in the format: jdbc:mysql://your_host:port/name_of_database
   connection:
     # Settings for JDBC_HOST
-    jdbc_url: jdbc:sqlite:plugins/LiteEco/database.db
+    jdbc_url: "jdbc:sqlite:plugins/LiteEco/database.db"
     # The username of the user to connect to your database (MySQL only).
     username: user_name
     # The password of the user to connect to your database (MySQL only).
