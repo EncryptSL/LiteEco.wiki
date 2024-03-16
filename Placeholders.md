@@ -13,9 +13,9 @@ By leveraging custom placeholders provided by LiteEco, you can dynamically showc
 
 ## Requirements
 
-To make use of the LiteEco custom placeholders, you need to download: [PlaceholderAPI][PAPI]
+To make use of the LiteEco custom placeholders, you need to download: [PlaceholderAPI][PAPI] or [MiniPlaceholders][MiniPlaceholders]
 
-## Available Placeholders
+## PAPI Available Placeholders
 
 - `%liteeco_balance%`
     - Displays the raw balance output for the player.
@@ -35,12 +35,47 @@ To make use of the LiteEco custom placeholders, you need to download: [Placehold
 
 - `%liteeco_top_balance_%`
     - Displays the raw balance of the player at the specified position in the richest player list.
-    - (The maximum value is 10)
+    - (The value is not limited) # Since version 1.4.2
 
+- `%liteeco_top_compacted_%`
+    - Displays the balance in a compacted format, using metric prefixes to abbreviate large numbers.
+    - (The value is not limited) # Since version 1.4.2
 
 - `%liteeco_top_formatted_%`
     - Displays the balance in a fancy format, from the player at the specified position in the richest player list.
-    - (The maximum value is 10)
+    - (The value is not limited) # Since version 1.4.2
+
+---
+
+## Mini Available Placeholders
+
+- `<lite-eco_balance>`
+    - Displays the raw balance output for the player.
+
+
+- `<lite-eco_balance_compacted>`
+    - Displays the balance in a compacted format, using metric prefixes to abbreviate large numbers.
+
+
+- `<lite-eco_balance_formatted>`
+    - Displays the balance in a fancy format, making it more visually appealing.
+
+
+- `<lite-eco_top_player:[position]>`
+    - Displays the name of the player at the specified position in the richest player list.
+
+
+- `<lite-eco_top_balance:[position]>`
+    - Displays the raw balance of the player at the specified position in the richest player list.
+    - (The value is not limited) # Since version 1.4.2
+
+- `<lite-eco_top_compacted:[position]>`
+    - Displays the raw balance of the player at the specified position in the richest player list.
+    - (The value is not limited) # Since version 1.4.2
+
+- `<lite-eco_top_formatted:[position]>`
+    - Displays the balance in a fancy format, from the player at the specified position in the richest player list.
+    - (The value is not limited) # Since version 1.4.2
 
 ---
 
@@ -52,3 +87,4 @@ To make use of the LiteEco custom placeholders, you need to download: [Placehold
 
 [Banner]: https://i.ibb.co/gvpv3CX/LiteEco.jpg
 [PAPI]: https://github.com/PlaceholderAPI/PlaceholderAPI
+[MiniPlaceholders]: https://github.com/MiniPlaceholders/MiniPlaceholders
