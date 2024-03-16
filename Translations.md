@@ -10,7 +10,7 @@
 
 LiteEco supports translations, allowing the plugin to be used in different languages.
 
-Translations in LiteEco are built on [Locales](https://github.com/EncryptSL/LiteEco/blob/main/src/main/kotlin/encryptsl/cekuj/net/config/Locales.kt), and you can find a list of available locales [here][Locales]. 
+Translations in LiteEco are built on [Locales](https://github.com/EncryptSL/LiteEco/blob/main/src/main/kotlin/com/github/encryptsl/lite/eco/common/config/Locales.kt), and you can find a list of available locales [here][Locales]. 
 
 These locales represent different language codes supported by the plugin.
 
