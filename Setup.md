@@ -87,4 +87,6 @@ database:
     username: user_name
     # The password of the user to connect to your database (MySQL only).
     password: password
+  # You can enable sql-plugin-logger for some problems with database...
+  sql-plugin-logger: false # Since version 1.4.4
 ```
