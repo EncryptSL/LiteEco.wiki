@@ -57,7 +57,7 @@ You can use the permission groups to give access to all children permissions.
   Permission: lite.eco.admin.add
 
 # Add money to everyone.
-/eco gadd <amount>:
+/eco gadd <amount>: # Removed in version 1.4.4
 /eco global add <amount>: # New since 1.4.4-SNAPSHOT
   Permission: lite.eco.admin.gadd
   Permission: lite.eco.admin.global.add # New since 1.4.4
@@ -67,19 +67,19 @@ You can use the permission groups to give access to all children permissions.
   Permission: lite.eco.admin.set
 
 # Set a fixed money amount for everyone.
-/eco gset <amount>:
+/eco gset <amount>: # Removed in version 1.4.4
 /eco global set <amount>: New since 1.4.4
   Permission: lite.eco.admin.gset
   Permission: lite.eco.admin.global.set # New since 1.4.4
 
 # Withdraw money from a player.
-/eco remove <player> <amount>:
+/eco remove <player> <amount>: # Removed in version 1.4.4
 /eco withdraw <player> <amount>: # New since 1.4.4
   Permission: lite.eco.admin.remove
   Permission: lite.eco.admin.withdraw # New since 1.4.4
 
 # Withdraw money from everyone.
-/eco gremove <amount>:
+/eco gremove <amount>: # Removed in version 1.4.4
 /eco global remove <amount>: # New since 1.4.4
   Permission: lite.eco.admin.gremove
   Permission: lite.eco.admin.global.withdraw # New since 1.4.4
