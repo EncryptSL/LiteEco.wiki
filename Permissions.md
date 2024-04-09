@@ -84,6 +84,10 @@ You can use the permission groups to give access to all children permissions.
   Permission: lite.eco.admin.gremove
   Permission: lite.eco.admin.global.withdraw # New since 1.4.4
 
+# This command remove player account with balance and his cache from database.
+/eco delete <account>
+  Permission: lite.eco.admin.delete
+
 # Monolog - Information about payment, withdraw, deposit etc...
 # New Since 1.4.5
 /eco monolog [page] [player]:
