@@ -24,8 +24,8 @@ plugin:
   translation: EN_US
   # Plugin prefix
   prefix: "<#64646F>[<#F9AD47>LiteEco<#64646F>]</#64646F>"
-  # Debugging
-  debug: false
+  # Enable or disable Metrics
+  metrics: true # Since 1.4.5
 ```
 
 ## Economy Settings
@@ -48,6 +48,9 @@ economy:
   balance_limit_check: true
   # Convert large currency values into a more compact format.
   compact_display: false
+  # Enable logging about economies activities add, set, withdraw, pay money.
+  # Command /eco monolog [player]
+  monolog_activity: true # Since 1.4.5
 ```
 
 ## Message Settings
