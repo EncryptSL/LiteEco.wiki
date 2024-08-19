@@ -98,7 +98,7 @@ You can use the permission groups to give access to all children permissions.
   Permission: lite.eco.admin.lang
 
 # Purge data that meet certain requirements.
-/eco purge <argument>:
+/eco purge <argument> [currency]:
   Permission: lite.eco.admin.purge
 
 # Migrate the database between SQL or CSV.
