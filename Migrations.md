@@ -1,6 +1,4 @@
-# Version Migrations GUIDE
-
-# From 1.4.7-SNAPSHOT to 1.4.9-SNAPSHOT MultiCurrencies
+# 1.4.9-SNAPSHOT MultiCurrencies
 Hello dear users of LiteEco, plugin since 1.4.8 beta and new version have support for multicurrencies.
 
 There is now easy answer how export data from file database.db, plugin have inside more changes nessesary to works with multicurrencies and single currency like a previous version.
