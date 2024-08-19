@@ -60,7 +60,7 @@ You can use the permission groups to give access to all children permissions.
 /eco gadd <amount>: # Removed in version 1.4.4
 /eco global add <amount> [currency]: # New since 1.4.9-SNAPSHOT
   Permission: lite.eco.admin.gadd
-  Permission: lite.eco.admin.global.add # New since 1.4.4
+  Permission: lite.eco.admin.global.add # New since 1.4.9
 
 # Set a fixed money amount for a player.
 /eco set <player> <amount> [currency]:
@@ -70,19 +70,19 @@ You can use the permission groups to give access to all children permissions.
 /eco gset <amount>: # Removed in version 1.4.4
 /eco global set <amount> [currency]: New since 1.4.9
   Permission: lite.eco.admin.gset
-  Permission: lite.eco.admin.global.set # New since 1.4.4
+  Permission: lite.eco.admin.global.set # New since 1.4.9
 
 # Withdraw money from a player.
 /eco remove <player> <amount>: # Removed in version 1.4.4
-/eco withdraw <player> <amount> [currency]: # New since 1.4.4
+/eco withdraw <player> <amount> [currency]: # New since 1.4.9
   Permission: lite.eco.admin.remove
   Permission: lite.eco.admin.withdraw # New since 1.4.4
 
 # Withdraw money from everyone.
 /eco gremove <amount>: # Removed in version 1.4.4
-/eco global remove <amount> [currency]: # New since 1.4.4
+/eco global remove <amount> [currency]: # New since 1.4.9
   Permission: lite.eco.admin.gremove
-  Permission: lite.eco.admin.global.withdraw # New since 1.4.4
+  Permission: lite.eco.admin.global.withdraw # New since 1.4.9
 
 # This command remove player account with balance and his cache from database.
 /eco delete <account> [currency]
