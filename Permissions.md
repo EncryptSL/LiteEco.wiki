@@ -42,6 +42,8 @@ You can use the permission groups to give access to all children permissions.
 ## Admin commands
 
 `lite.eco.admin`
+`lite.eco.suggestion.players`
+  - Shows player nicknames to admins.
 
 ```YAML
 # Main admin command for LiteEco.
