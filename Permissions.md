@@ -86,7 +86,7 @@ You can use the permission groups to give access to all children permissions.
 
 # Withdraw money from everyone.
 /eco gremove <amount>: # Removed in version 1.4.4
-/eco global remove <amount> [currency]: # New since 1.4.9
+/eco global withdraw <amount> [currency]: # New since 1.4.9
   Permission: lite.eco.admin.gremove
   Permission: lite.eco.admin.global.withdraw # New since 1.4.9
 
@@ -99,29 +99,34 @@ You can use the permission groups to give access to all children permissions.
 /eco monolog [page] [player]:
   Permission: lite.eco.admin.monolog
 
-# Switch the translation language.
-/eco lang [LANG_KEY]:
-  Permission: lite.eco.admin.lang
-
 # Purge data that meet certain requirements.
 /eco purge <argument> [currency]:
+/eco database purge <argument> [currency]: New since 1.5.6
   Permission: lite.eco.admin.purge
 
 # Migrate the database between SQL or CSV.
 /eco migration <argument>:
+/eco database export <argument>: # New since 1.5.6
   Permission: lite.eco.admin.migration
+  Permission: lite.eco.admin.export
 
 # Convert economy from other plugin to LiteEco
 # But not to other plugin.
 # Since 1.4.2 and above.
 /eco convert <economy>:
+/eco database import: # New since 1.5.6
   Permission: lite.eco.admin.convert
+  Permission: lite.eco.admin.import # New since 1.5.6
 
 # Create non player accounts and save into database.
 /eco debug create accounts <amount>:
   Permission: lite.eco.debug.create.accounts
 
+# Switch the translation language.
+/eco config lang [LANG_KEY]:
+  Permission: lite.eco.admin.lang
+
 # Reload the configuration.
-/eco reload:
+/eco config reload:
   Permission: lite.eco.admin.reload
 ```
