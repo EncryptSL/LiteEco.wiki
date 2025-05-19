@@ -34,10 +34,10 @@ With an intuitive command interface designed for both console and in-game usage,
 
 - **Importing of economy from others plugins** :heavy_check_mark:
 
- - Import economy from others supported plugins to LiteEco
- - CraftConomy3 :green_heart:
- - ScruffyBoyEconomy :green_heart:
- - Essentials :green_heart:
+  - Import economy from others supported plugins to LiteEco
+    - CraftConomy3 :green_heart:
+    - ScruffyBoyEconomy :green_heart:
+    - Essentials :green_heart:
 
 <div align=center>
 
