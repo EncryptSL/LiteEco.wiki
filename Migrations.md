@@ -94,7 +94,7 @@ database:
 ```
 
 ### How migrate my old lite_eco table to multicurrencies ?
-You can export your old table with command /eco migration [**SQL, CSV, LEGACY_TABLE, SQL_LITE_FILE**]
+You can export your old table with command /eco database export [**SQL, CSV, LEGACY_TABLE, SQL_LITE_FILE**]
 
 Explanations:
 - SQL: Exports your table data into file migration/economy_migration_<current_timestamp>.sql
