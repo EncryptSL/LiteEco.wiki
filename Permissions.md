@@ -30,6 +30,7 @@ You can use the permission groups to give access to all children permissions.
 /money bal [player] [currency]:
   Permission: lite.eco.balance
   Permission: lite.eco.balance.(currency) # Allow check selected balance of currency - this also is connected with suggestions.
+  Permission: lite.eco.balance.others # Allow check others balance.
   Permission: lite.eco.balance.* # Allows check all exists of currencies
 
 # Shows the richest players.
