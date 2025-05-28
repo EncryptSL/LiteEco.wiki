@@ -158,7 +158,7 @@
 -   **Permission:**  `lite.eco.admin.purge`
     
 
-### `/eco database export <argument>`
+### `/eco database export <argument> [currency]`
 
 -   **Description:** Export database
     
