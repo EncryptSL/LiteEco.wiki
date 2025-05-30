@@ -114,11 +114,13 @@ database:
   # For SQLite, the path to the SQLite database file: jdbc:sqlite:plugins/LiteEco/database.db
   # For MySQL, the JDBC connection URL in the format: jdbc:mysql://your_host:port/name_of_database
   # For MariaDB, the JDBC connection URL in the format: jdbc:mariadb://your_host:port/name_of_database
+  # For PostgreSQL, the JDBC connection URL in the format: jdbc:postgresql://your_host:port/name_of_database
 
   # Drivers:
   #
   # MariaDB - org.mariadb.jdbc.Driver (https://youtrack.jetbrains.com/issue/EXPOSED-170)
   # MySQL - com.mysql.cj.jdbc.Driver Don't use if you have MariaDB version 11.X and newer.
+  # PostgreSQL - org.postgresql.Driver
   # SQL - org.sqlite.JDBC
   connection:
     # Settings for DriverClassName
