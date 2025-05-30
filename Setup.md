@@ -102,36 +102,102 @@ messages:
     notify_set: true
 ```
 
-## Database Settings
+# 📦 Database Settings
 
-These settings are used to configure the database or SQLite connection for storing LiteEco data.
+LiteEco supports multiple database types for storing plugin data, including **SQLite**, **MySQL**, **MariaDB**, and **PostgreSQL**.
 
-You can choose to use either MySQL or SQLite by providing the appropriate connection details.
+You can configure the database connection in the `config.yml` file under the `database:` section.
 
-```YAML
-# Settings for Database or SQLite connection.
+---
+
+## ⚙️ Configuration Example
+
+```yaml
 database:
-  # For SQLite, the path to the SQLite database file: jdbc:sqlite:plugins/LiteEco/database.db
-  # For MySQL, the JDBC connection URL in the format: jdbc:mysql://your_host:port/name_of_database
-  # For MariaDB, the JDBC connection URL in the format: jdbc:mariadb://your_host:port/name_of_database
-  # For PostgreSQL, the JDBC connection URL in the format: jdbc:postgresql://your_host:port/name_of_database
-
-  # Drivers:
-  #
-  # MariaDB - org.mariadb.jdbc.Driver (https://youtrack.jetbrains.com/issue/EXPOSED-170)
-  # MySQL - com.mysql.cj.jdbc.Driver Don't use if you have MariaDB version 11.X and newer.
-  # PostgreSQL - org.postgresql.Driver
-  # SQL - org.sqlite.JDBC
   connection:
-    # Settings for DriverClassName
     driverClassName: "org.sqlite.JDBC"
-    # Settings for JDBC_HOST
     jdbc_url: "jdbc:sqlite:plugins/LiteEco/database.db"
-    # The username of the user to connect to your database (MySQL only).
     username: user_name
-    # The password of the user to connect to your database (MySQL only).
     password: password
 
-  # You can enable sql-plugin-logger for some problems with database...
   sql-plugin-logger: false
 ```
+
+---
+
+## 🗃️ Supported Database Types
+
+You can use any of the following database systems by setting the appropriate `driverClassName` and `jdbc_url`:
+
+### • SQLite
+- **JDBC URL**:  
+  ```
+  jdbc:sqlite:plugins/LiteEco/database.db
+  ```
+- **Driver**:  
+  ```
+  org.sqlite.JDBC
+  ```
+
+### • MySQL
+- **JDBC URL**:  
+  ```
+  jdbc:mysql://your_host:port/name_of_database
+  ```
+- **Driver**:  
+  ```
+  com.mysql.cj.jdbc.Driver
+  ```
+- ⚠️ **Note**: Do **not** use this driver with MariaDB version 11.x or newer.
+
+### • MariaDB
+- **JDBC URL**:  
+  ```
+  jdbc:mariadb://your_host:port/name_of_database
+  ```
+- **Driver**:  
+  ```
+  org.mariadb.jdbc.Driver
+  ```
+- 🔗 [Driver issue reference (JetBrains)](https://youtrack.jetbrains.com/issue/EXPOSED-170)
+
+### • PostgreSQL
+- **JDBC URL**:  
+  ```
+  jdbc:postgresql://your_host:port/name_of_database
+  ```
+- **Driver**:  
+  ```
+  org.postgresql.Driver
+  ```
+
+---
+
+## 🔐 Authentication
+
+For **MySQL** and **MariaDB**, you must provide:
+
+- `username`: The database user
+- `password`: The user's password
+
+These are not required for **SQLite**.
+
+---
+
+## 🛠️ Troubleshooting
+
+- If you experience issues with SQL queries or connections, you can enable the plugin's internal SQL logger:
+
+```yaml
+sql-plugin-logger: true
+```
+
+This may help with debugging database-related problems.
+
+---
+
+## ✅ Tips
+
+- Always verify your `driverClassName` matches the database type you're using.
+- Ensure your database server allows external connections if you're hosting it remotely.
+- When using SQLite, no external server is required – the database is stored locally.
