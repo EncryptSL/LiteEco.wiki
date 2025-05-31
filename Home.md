@@ -50,7 +50,7 @@ Whether you’re running a small survival server or a network with advanced need
 
 - 🔗 [Source Code](https://github.com/EncryptSL/LiteEco)
 - 🐛 [Issue Tracker](https://github.com/EncryptSL/LiteEco/issues)
-- 📥 [Releases](https://github.com/EncryptSL/LiteEco/releases)
+- 📥 [Releases](https://www.spigotmc.org/resources/liteeco-simple-economy-plugin-1-21-x.101934/updates)
 - 🧪 [bStats Metrics](https://bstats.org/plugin/bukkit/LiteEco)
 
 ---
