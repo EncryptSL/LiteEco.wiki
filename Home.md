@@ -66,7 +66,7 @@ Feel free to open issues, suggest features, or submit pull requests.
 
 If you like LiteEco and want to support its development, consider buying me a coffee:
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/tvoje_jmeno)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/encryptsl)
 
 > Thank you for your support! ❤️
 
