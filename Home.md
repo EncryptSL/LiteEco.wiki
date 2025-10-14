@@ -34,6 +34,7 @@ It is designed to be fast, modular, and easy to configure – with support for m
 - [Using Multiple Currencies](Economy-Settings#-currencies)
 - [PostgreSQL / MySQL Setup](Database-Settings#-postgresql)
 - [Debugging & Logging](Plugin-Settings#-vault-debug)
+- [Export & Money](Export-Data)
 
 ---
 
