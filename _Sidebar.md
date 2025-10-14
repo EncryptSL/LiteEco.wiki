@@ -6,5 +6,6 @@
 - [Economy Settings](Economy-Settings)
 - [Commands](Commands-&-Permissions)
 - [Placeholders](Placeholders)
+
 - [Export & Money](Export-Data)
 - [FAQ](FAQ)
