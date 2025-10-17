@@ -171,7 +171,7 @@
 
 -   **Description:** Import from other plugins
     
--   **Plugins:**  `EssentialsX`, `BetterEconomy`, `ScruffyBoyEconomy`, `CraftConomy3`
+-   **Plugins:**  `EssentialsX`, `BetterEconomy`, `ScruffyBoyEconomy`, `CraftConomy3`, `TheosisEconomy`
     
 -   **Permission:**  `lite.eco.admin.import`
     
