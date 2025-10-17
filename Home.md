@@ -35,6 +35,7 @@ It is designed to be fast, modular, and easy to configure – with support for m
 - [PostgreSQL / MySQL Setup](Database-Settings#-postgresql)
 - [Debugging & Logging](Plugin-Settings#-vault-debug)
 - [Export & Money](Export-Data)
+- [Export & 3rd Plugins](Import-&-3rd-Plugins)
 
 ---
 
