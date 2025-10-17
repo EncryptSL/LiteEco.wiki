@@ -6,6 +6,6 @@
 - [Economy Settings](Economy-Settings)
 - [Commands](Commands-&-Permissions)
 - [Placeholders](Placeholders)
-
 - [Export & Money](Export-Data)
+- [Import & 3rd Plugins](Import-&-3rd-Plugins)
 - [FAQ](FAQ)
